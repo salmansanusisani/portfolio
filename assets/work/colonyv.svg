@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680" role="img" aria-label="colonyv project artwork">
+
+  <defs>
+    <radialGradient id="bg-colonyv" cx="50%" cy="38%" r="78%">
+      <stop offset="0%" stop-color="#3d5a12" stop-opacity="1.000"/>
+      <stop offset="55%" stop-color="#0c0f0a" stop-opacity="0.000"/>
+    </radialGradient>
+    <linearGradient id="fade-colonyv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0c0f0a" stop-opacity="0.000"/>
+      <stop offset="100%" stop-color="#0c0f0a" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="grain-colonyv" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+    <filter id="soft-colonyv" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="glow-colonyv" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="680" fill="#0c0f0a"/>
+  <rect width="900" height="680" fill="url(#bg-colonyv)"/>
+  <rect width="900" height="680" fill="url(#fade-colonyv)" opacity="0.665"/>
+  <g stroke="#c6ff4a" stroke-width="1" opacity="0.190">
+    <line x1="0" y1="120" x2="900" y2="120"/>
+    <line x1="0" y1="560" x2="900" y2="560"/>
+    <line x1="120" y1="0" x2="120" y2="680"/>
+    <line x1="780" y1="0" x2="780" y2="680"/>
+  </g>
+  <rect x="28" y="28" width="844" height="624" fill="none" stroke="#c6ff4a" stroke-opacity="0.342"/>
+  <text x="52" y="62" font-family="monospace" font-size="15" letter-spacing="4" fill="#c6ff4a" opacity="1.000">COLONYV</text>
+  <text x="52" y="640" font-family="monospace" font-size="12" letter-spacing="3" fill="#ffffff" opacity="0.665">SALMAN SANUSI SANI / SELECTED WORK</text>
+
+    <circle cx="450" cy="330" r="230" fill="#c6ff4a" opacity="0.114" filter="url(#soft-colonyv)"/>
+    <line x1="291.88864077441394" y1="274.13907828973606" x2="299.6981570124626" y2="430.19917842699215" stroke="#c6ff4a" stroke-opacity="0.232" stroke-width="1"/><line x1="291.88864077441394" y1="274.13907828973606" x2="190.61520573683083" y2="459.61461076745763" stroke="#c6ff4a" stroke-opacity="0.167" stroke-width="1"/><line x1="291.88864077441394" y1="274.13907828973606" x2="285.66335525829345" y2="213.62589408177882" stroke="#c6ff4a" stroke-opacity="0.346" stroke-width="1"/><line x1="291.88864077441394" y1="274.13907828973606" x2="295.9023498184979" y2="128.28580688452348" stroke="#c6ff4a" stroke-opacity="0.245" stroke-width="1"/><line x1="291.88864077441394" y1="274.13907828973606" x2="298.0791295180097" y2="145.8716108603403" stroke="#c6ff4a" stroke-opacity="0.266" stroke-width="1"/><line x1="291.88864077441394" y1="274.13907828973606" x2="340.80282046925277" y2="168.865607669577" stroke="#c6ff4a" stroke-opacity="0.280" stroke-width="1"/><line x1="291.88864077441394" y1="274.13907828973606" x2="332.66563267447054" y2="145.26665695244446" stroke="#c6ff4a" stroke-opacity="0.257" stroke-width="1"/><line x1="461.9308544928208" y1="430.760584785603" x2="299.6981570124626" y2="430.19917842699215" stroke="#c6ff4a" stroke-opacity="0.225" stroke-width="1"/><line x1="461.9308544928208" y1="430.760584785603" x2="441.7965601896867" y2="477.0489462092519" stroke="#c6ff4a" stroke-opacity="0.358" stroke-width="1"/><line x1="461.9308544928208" y1="430.760584785603" x2="581.7902755644172" y2="302.1906486270018" stroke="#c6ff4a" stroke-opacity="0.209" stroke-width="1"/><line x1="461.9308544928208" y1="430.760584785603" x2="671.9499072805047" y2="375.48419574974105" stroke="#c6ff4a" stroke-opacity="0.160" stroke-width="1"/><line x1="299.6981570124626" y1="430.19917842699215" x2="190.61520573683083" y2="459.61461076745763" stroke="#c6ff4a" stroke-opacity="0.284" stroke-width="1"/><line x1="299.6981570124626" y1="430.19917842699215" x2="285.66335525829345" y2="213.62589408177882" stroke="#c6ff4a" stroke-opacity="0.160" stroke-width="1"/><line x1="299.6981570124626" y1="430.19917842699215" x2="441.7965601896867" y2="477.0489462092519" stroke="#c6ff4a" stroke-opacity="0.240" stroke-width="1"/><line x1="699.9299966869876" y1="214.58693229593337" x2="581.7902755644172" y2="302.1906486270018" stroke="#c6ff4a" stroke-opacity="0.243" stroke-width="1"/><line x1="699.9299966869876" y1="214.58693229593337" x2="671.9499072805047" y2="375.48419574974105" stroke="#c6ff4a" stroke-opacity="0.224" stroke-width="1"/><line x1="285.66335525829345" y1="213.62589408177882" x2="295.9023498184979" y2="128.28580688452348" stroke="#c6ff4a" stroke-opacity="0.316" stroke-width="1"/><line x1="285.66335525829345" y1="213.62589408177882" x2="298.0791295180097" y2="145.8716108603403" stroke="#c6ff4a" stroke-opacity="0.336" stroke-width="1"/><line x1="285.66335525829345" y1="213.62589408177882" x2="340.80282046925277" y2="168.865607669577" stroke="#c6ff4a" stroke-opacity="0.334" stroke-width="1"/><line x1="285.66335525829345" y1="213.62589408177882" x2="332.66563267447054" y2="145.26665695244446" stroke="#c6ff4a" stroke-opacity="0.319" stroke-width="1"/><line x1="295.9023498184979" y1="128.28580688452348" x2="298.0791295180097" y2="145.8716108603403" stroke="#c6ff4a" stroke-opacity="0.397" stroke-width="1"/><line x1="295.9023498184979" y1="128.28580688452348" x2="340.80282046925277" y2="168.865607669577" stroke="#c6ff4a" stroke-opacity="0.346" stroke-width="1"/><line x1="295.9023498184979" y1="128.28580688452348" x2="332.66563267447054" y2="145.26665695244446" stroke="#c6ff4a" stroke-opacity="0.370" stroke-width="1"/><line x1="441.7965601896867" y1="477.0489462092519" x2="581.7902755644172" y2="302.1906486270018" stroke="#c6ff4a" stroke-opacity="0.152" stroke-width="1"/><line x1="581.7902755644172" y1="302.1906486270018" x2="671.9499072805047" y2="375.48419574974105" stroke="#c6ff4a" stroke-opacity="0.280" stroke-width="1"/><line x1="298.0791295180097" y1="145.8716108603403" x2="340.80282046925277" y2="168.865607669577" stroke="#c6ff4a" stroke-opacity="0.360" stroke-width="1"/><line x1="298.0791295180097" y1="145.8716108603403" x2="332.66563267447054" y2="145.26665695244446" stroke="#c6ff4a" stroke-opacity="0.377" stroke-width="1"/><line x1="340.80282046925277" y1="168.865607669577" x2="332.66563267447054" y2="145.26665695244446" stroke="#c6ff4a" stroke-opacity="0.388" stroke-width="1"/><circle cx="291.88864077441394" cy="274.13907828973606" r="6.9747681664302945" fill="#c6ff4a" filter="url(#glow-colonyv)"/><circle cx="291.88864077441394" cy="274.13907828973606" r="18.974768166430295" fill="none" stroke="#c6ff4a" stroke-opacity="0.532"/><circle cx="461.9308544928208" cy="430.760584785603" r="8.73410201142542" fill="#c6ff4a" filter="url(#glow-colonyv)"/><circle cx="461.9308544928208" cy="430.760584785603" r="20.73410201142542" fill="none" stroke="#c6ff4a" stroke-opacity="0.532"/><circle cx="299.6981570124626" cy="430.19917842699215" r="4.457583195995539" fill="#c6ff4a" filter="url(#glow-colonyv)"/><circle cx="299.6981570124626" cy="430.19917842699215" r="16.45758319599554" fill="none" stroke="#c6ff4a" stroke-opacity="0.532"/><circle cx="699.9299966869876" cy="214.58693229593337" r="6.417718519689515" fill="#c6ff4a" filter="url(#glow-colonyv)"/><circle cx="699.9299966869876" cy="214.58693229593337" r="18.417718519689515" fill="none" stroke="#c6ff4a" stroke-opacity="0.532"/><circle cx="190.61520573683083" cy="459.61461076745763" r="4.807840069755912" fill="#c6ff4a" filter="url(#glow-colonyv)"/><circle cx="285.66335525829345" cy="213.62589408177882" r="7.628976499428973" fill="#c6ff4a" filter="url(#glow-colonyv)"/><circle cx="295.9023498184979" cy="128.28580688452348" r="5.938989654649049" fill="#c6ff4a" filter="url(#glow-colonyv)"/><circle cx="441.7965601896867" cy="477.0489462092519" r="9.275415109703317" fill="#c6ff4a" filter="url(#glow-colonyv)"/><circle cx="581.7902755644172" cy="302.1906486270018" r="8.37656696792692" fill="#c6ff4a" filter="url(#glow-colonyv)"/><circle cx="298.0791295180097" cy="145.8716108603403" r="5.322411711094901" fill="#c6ff4a" filter="url(#glow-colonyv)"/><circle cx="671.9499072805047" cy="375.48419574974105" r="6.689169952180237" fill="#c6ff4a" filter="url(#glow-colonyv)"/><circle cx="340.80282046925277" cy="168.865607669577" r="8.939683406846598" fill="#c6ff4a" filter="url(#glow-colonyv)"/><circle cx="332.66563267447054" cy="145.26665695244446" r="7.486134417355061" fill="#c6ff4a" filter="url(#glow-colonyv)"/>
+    <g fill="none" stroke="#c6ff4a" stroke-opacity="0.950">
+      <circle cx="450" cy="330" r="250" stroke-dasharray="3 12"/>
+    </g>
+    <text x="90" y="430" font-family="monospace" font-size="13" fill="#c6ff4a" opacity="1.000">7 AGENTS</text>
+    <text x="90" y="455" font-family="monospace" font-size="13" fill="#fff" opacity="0.665">DISCOVER / VERIFY</text>
+    <text x="90" y="480" font-family="monospace" font-size="13" fill="#fff" opacity="0.665">PRODUCE / PUBLISH</text>
+<rect width="900" height="680" filter="url(#grain-colonyv)" opacity="0.9"/>
+</svg>

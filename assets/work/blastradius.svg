@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680" role="img" aria-label="blastradius project artwork">
+
+  <defs>
+    <radialGradient id="bg-blastradius" cx="50%" cy="38%" r="78%">
+      <stop offset="0%" stop-color="#6b4a10" stop-opacity="1.000"/>
+      <stop offset="55%" stop-color="#100e09" stop-opacity="0.000"/>
+    </radialGradient>
+    <linearGradient id="fade-blastradius" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#100e09" stop-opacity="0.000"/>
+      <stop offset="100%" stop-color="#100e09" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="grain-blastradius" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+    <filter id="soft-blastradius" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="glow-blastradius" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="680" fill="#100e09"/>
+  <rect width="900" height="680" fill="url(#bg-blastradius)"/>
+  <rect width="900" height="680" fill="url(#fade-blastradius)" opacity="0.665"/>
+  <g stroke="#ffb43a" stroke-width="1" opacity="0.190">
+    <line x1="0" y1="120" x2="900" y2="120"/>
+    <line x1="0" y1="560" x2="900" y2="560"/>
+    <line x1="120" y1="0" x2="120" y2="680"/>
+    <line x1="780" y1="0" x2="780" y2="680"/>
+  </g>
+  <rect x="28" y="28" width="844" height="624" fill="none" stroke="#ffb43a" stroke-opacity="0.342"/>
+  <text x="52" y="62" font-family="monospace" font-size="15" letter-spacing="4" fill="#ffb43a" opacity="1.000">BLASTRADIUS</text>
+  <text x="52" y="640" font-family="monospace" font-size="12" letter-spacing="3" fill="#ffffff" opacity="0.665">SALMAN SANUSI SANI / SELECTED WORK</text>
+
+    <circle cx="220" cy="340" r="120" fill="#ffb43a" opacity="0.190" filter="url(#soft-blastradius)"/>
+    <circle cx="220" cy="340" r="40" fill="none" stroke="#ffb43a" stroke-opacity="0.665" stroke-dasharray=""/><circle cx="220" cy="340" r="74" fill="none" stroke="#ffb43a" stroke-opacity="0.551" stroke-dasharray="2 8"/><circle cx="220" cy="340" r="108" fill="none" stroke="#ffb43a" stroke-opacity="0.437" stroke-dasharray=""/><circle cx="220" cy="340" r="142" fill="none" stroke="#ffb43a" stroke-opacity="0.323" stroke-dasharray="2 8"/><path d="M220 340 C 300 340, 300 112.97728529199958, 380 112.97728529199958" fill="none" stroke="#ffb43a" stroke-opacity="0.665" stroke-width="1"/><path d="M220 340 C 300 340, 300 332.8827047836967, 380 332.8827047836967" fill="none" stroke="#ffb43a" stroke-opacity="0.665" stroke-width="1"/><path d="M220 340 C 300 340, 300 561.2621219037101, 380 561.2621219037101" fill="none" stroke="#ffb43a" stroke-opacity="0.665" stroke-width="1"/><path d="M380 112.97728529199958 C 460 112.97728529199958, 460 120.54381218506023, 540 120.54381218506023" fill="none" stroke="#ffb43a" stroke-opacity="0.532" stroke-width="1"/><path d="M380 112.97728529199958 C 460 112.97728529199958, 460 272.72604323613143, 540 272.72604323613143" fill="none" stroke="#ffb43a" stroke-opacity="0.532" stroke-width="1"/><path d="M380 112.97728529199958 C 460 112.97728529199958, 460 561.0073224687949, 540 561.0073224687949" fill="none" stroke="#ffb43a" stroke-opacity="0.532" stroke-width="1"/><path d="M380 332.8827047836967 C 460 332.8827047836967, 460 120.54381218506023, 540 120.54381218506023" fill="none" stroke="#ffb43a" stroke-opacity="0.532" stroke-width="1"/><path d="M380 332.8827047836967 C 460 332.8827047836967, 460 272.72604323613143, 540 272.72604323613143" fill="none" stroke="#ffb43a" stroke-opacity="0.532" stroke-width="1"/><path d="M380 332.8827047836967 C 460 332.8827047836967, 460 404.19966091945145, 540 404.19966091945145" fill="none" stroke="#ffb43a" stroke-opacity="0.532" stroke-width="1"/><path d="M380 561.2621219037101 C 460 561.2621219037101, 460 120.54381218506023, 540 120.54381218506023" fill="none" stroke="#ffb43a" stroke-opacity="0.532" stroke-width="1"/><path d="M380 561.2621219037101 C 460 561.2621219037101, 460 272.72604323613143, 540 272.72604323613143" fill="none" stroke="#ffb43a" stroke-opacity="0.532" stroke-width="1"/><path d="M380 561.2621219037101 C 460 561.2621219037101, 460 404.19966091945145, 540 404.19966091945145" fill="none" stroke="#ffb43a" stroke-opacity="0.532" stroke-width="1"/><path d="M380 561.2621219037101 C 460 561.2621219037101, 460 561.0073224687949, 540 561.0073224687949" fill="none" stroke="#ffb43a" stroke-opacity="0.532" stroke-width="1"/><path d="M540 120.54381218506023 C 620 120.54381218506023, 620 119.04308008728549, 700 119.04308008728549" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 120.54381218506023 C 620 120.54381218506023, 620 239.96432806365192, 700 239.96432806365192" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 120.54381218506023 C 620 120.54381218506023, 620 330.2521893964149, 700 330.2521893964149" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 272.72604323613143 C 620 272.72604323613143, 620 119.04308008728549, 700 119.04308008728549" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 272.72604323613143 C 620 272.72604323613143, 620 239.96432806365192, 700 239.96432806365192" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 272.72604323613143 C 620 272.72604323613143, 620 330.2521893964149, 700 330.2521893964149" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 272.72604323613143 C 620 272.72604323613143, 620 452.6371067063883, 700 452.6371067063883" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 272.72604323613143 C 620 272.72604323613143, 620 557.1224901615642, 700 557.1224901615642" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 404.19966091945145 C 620 404.19966091945145, 620 119.04308008728549, 700 119.04308008728549" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 404.19966091945145 C 620 404.19966091945145, 620 239.96432806365192, 700 239.96432806365192" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 404.19966091945145 C 620 404.19966091945145, 620 330.2521893964149, 700 330.2521893964149" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 404.19966091945145 C 620 404.19966091945145, 620 452.6371067063883, 700 452.6371067063883" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 561.0073224687949 C 620 561.0073224687949, 620 119.04308008728549, 700 119.04308008728549" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 561.0073224687949 C 620 561.0073224687949, 620 330.2521893964149, 700 330.2521893964149" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 561.0073224687949 C 620 561.0073224687949, 620 452.6371067063883, 700 452.6371067063883" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><path d="M540 561.0073224687949 C 620 561.0073224687949, 620 557.1224901615642, 700 557.1224901615642" fill="none" stroke="#ffb43a" stroke-opacity="0.399" stroke-width="1"/><circle cx="220" cy="340" r="5" fill="#ffb43a" filter="url(#glow-blastradius)"/><circle cx="700" cy="119.04308008728549" r="5" fill="#ffb43a" filter="url(#glow-blastradius)"/><circle cx="700" cy="239.96432806365192" r="5" fill="#ffb43a" filter="url(#glow-blastradius)"/><circle cx="700" cy="330.2521893964149" r="5" fill="#ffb43a" filter="url(#glow-blastradius)"/><circle cx="700" cy="452.6371067063883" r="5" fill="#ffb43a" filter="url(#glow-blastradius)"/><circle cx="700" cy="557.1224901615642" r="5" fill="#ffb43a" filter="url(#glow-blastradius)"/>
+    <text x="170" y="420" font-family="monospace" font-size="12" fill="#ffb43a" opacity="1.000">users.email</text>
+    <text x="620" y="620" font-family="monospace" font-size="13" fill="#fff" opacity="0.665">RENAME → TRACE → FIX → PR</text>
+<rect width="900" height="680" filter="url(#grain-blastradius)" opacity="0.9"/>
+</svg>

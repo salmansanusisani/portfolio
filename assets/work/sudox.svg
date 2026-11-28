@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680" role="img" aria-label="sudox project artwork">
+
+  <defs>
+    <radialGradient id="bg-sudox" cx="50%" cy="38%" r="78%">
+      <stop offset="0%" stop-color="#2e2f7a" stop-opacity="1.000"/>
+      <stop offset="55%" stop-color="#0b0b12" stop-opacity="0.000"/>
+    </radialGradient>
+    <linearGradient id="fade-sudox" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b0b12" stop-opacity="0.000"/>
+      <stop offset="100%" stop-color="#0b0b12" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="grain-sudox" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+    <filter id="soft-sudox" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="glow-sudox" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="680" fill="#0b0b12"/>
+  <rect width="900" height="680" fill="url(#bg-sudox)"/>
+  <rect width="900" height="680" fill="url(#fade-sudox)" opacity="0.665"/>
+  <g stroke="#8a93ff" stroke-width="1" opacity="0.190">
+    <line x1="0" y1="120" x2="900" y2="120"/>
+    <line x1="0" y1="560" x2="900" y2="560"/>
+    <line x1="120" y1="0" x2="120" y2="680"/>
+    <line x1="780" y1="0" x2="780" y2="680"/>
+  </g>
+  <rect x="28" y="28" width="844" height="624" fill="none" stroke="#8a93ff" stroke-opacity="0.342"/>
+  <text x="52" y="62" font-family="monospace" font-size="15" letter-spacing="4" fill="#8a93ff" opacity="1.000">SUDOX</text>
+  <text x="52" y="640" font-family="monospace" font-size="12" letter-spacing="3" fill="#ffffff" opacity="0.665">SALMAN SANUSI SANI / SELECTED WORK</text>
+
+    <circle cx="450" cy="330" r="220" fill="#8a93ff" opacity="0.190" filter="url(#soft-sudox)"/>
+    <line x1="646" y1="330" x2="656" y2="330" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="643.0223195903927" y1="364.03504282271837" x2="652.8703971205149" y2="365.77152459938765" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="634.179753674038" y1="397.0359480918311" x2="643.5766798818971" y2="400.45614952508777" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="619.74097914175" y1="428" x2="628.4012331795943" y2="433" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="600.1447108513197" y1="455.9863714985617" x2="607.8051552825095" y2="462.4142475954271" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="575.9863714985618" y1="480.1447108513197" x2="582.4142475954271" y2="487.8051552825095" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="548" y1="499.74097914174996" x2="553" y2="508.4012331795943" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="517.0359480918311" y1="514.179753674038" x2="520.4561495250878" y2="523.5766798818971" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="484.03504282271837" y1="523.0223195903927" x2="485.77152459938765" y2="532.8703971205149" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="450" y1="526" x2="450" y2="536" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="415.9649571772817" y1="523.0223195903927" x2="414.22847540061235" y2="532.8703971205149" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="382.9640519081689" y1="514.179753674038" x2="379.54385047491223" y2="523.5766798818971" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="352.00000000000006" y1="499.74097914175" x2="347.00000000000006" y2="508.4012331795944" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="324.0136285014383" y1="480.1447108513197" x2="317.5857524045729" y2="487.8051552825095" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="299.8552891486803" y1="455.98637149856177" x2="292.1948447174906" y2="462.4142475954271" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="280.25902085825" y1="428" x2="271.5987668204056" y2="433" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="265.820246325962" y1="397.0359480918311" x2="256.4233201181029" y2="400.45614952508777" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="256.9776804096072" y1="364.0350428227183" x2="247.12960287948513" y2="365.77152459938765" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="254" y1="330" x2="244" y2="330" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="256.9776804096072" y1="295.96495717728163" x2="247.12960287948513" y2="294.2284754006123" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="265.820246325962" y1="262.9640519081689" x2="256.4233201181029" y2="259.54385047491223" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="280.25902085825004" y1="231.99999999999997" x2="271.5987668204057" y2="226.99999999999997" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="299.8552891486803" y1="204.0136285014383" x2="292.19484471749047" y2="197.5857524045729" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="324.01362850143823" y1="179.85528914868033" x2="317.5857524045729" y2="172.19484471749055" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="351.9999999999999" y1="160.25902085825007" x2="346.9999999999999" y2="151.59876682040567" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="382.9640519081688" y1="145.820246325962" x2="379.5438504749121" y2="136.4233201181029" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="415.96495717728163" y1="136.97768040960722" x2="414.22847540061235" y2="127.12960287948513" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="449.99999999999994" y1="134" x2="449.99999999999994" y2="124" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="484.03504282271825" y1="136.97768040960722" x2="485.7715245993876" y2="127.12960287948513" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="517.035948091831" y1="145.82024632596193" x2="520.4561495250877" y2="136.42332011810285" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="548" y1="160.25902085825004" x2="553" y2="151.59876682040564" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="575.9863714985617" y1="179.8552891486803" x2="582.4142475954271" y2="172.1948447174905" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="600.1447108513196" y1="204.01362850143823" x2="607.8051552825094" y2="197.58575240457284" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="619.7409791417499" y1="231.99999999999991" x2="628.4012331795943" y2="226.99999999999991" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="634.179753674038" y1="262.9640519081689" x2="643.5766798818971" y2="259.54385047491223" stroke="#8a93ff" stroke-opacity="0.760"/><line x1="643.0223195903927" y1="295.96495717728146" x2="652.8703971205148" y2="294.2284754006122" stroke="#8a93ff" stroke-opacity="0.760"/><ellipse cx="450" cy="330" rx="120" ry="52" fill="none" stroke="#8a93ff" stroke-opacity="0.950" transform="rotate(-18 450 330)"/><ellipse cx="450" cy="330" rx="182" ry="78" fill="none" stroke="#8a93ff" stroke-opacity="0.817" transform="rotate(-9 450 330)"/><ellipse cx="450" cy="330" rx="244" ry="104" fill="none" stroke="#8a93ff" stroke-opacity="0.684" transform="rotate(0 450 330)"/><ellipse cx="450" cy="330" rx="306" ry="130" fill="none" stroke="#8a93ff" stroke-opacity="0.551" transform="rotate(9 450 330)"/><ellipse cx="450" cy="330" rx="368" ry="156" fill="none" stroke="#8a93ff" stroke-opacity="0.418" transform="rotate(18 450 330)"/>
+    <circle cx="450" cy="330" r="58" fill="#0b0b12" stroke="#8a93ff" stroke-width="2"/>
+    <circle cx="450" cy="330" r="24" fill="#8a93ff" opacity="1.000" filter="url(#glow-sudox)"/>
+    <circle cx="450" cy="330" r="6" fill="#0b0b12"/>
+    <text x="90" y="470" font-family="monospace" font-size="13" fill="#8a93ff" opacity="1.000">LOCAL-FIRST</text>
+    <text x="90" y="495" font-family="monospace" font-size="13" fill="#fff" opacity="0.665">APPROVE → APPLY → VERIFY</text>
+<rect width="900" height="680" filter="url(#grain-sudox)" opacity="0.9"/>
+</svg>

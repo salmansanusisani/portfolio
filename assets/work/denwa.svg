@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680" role="img" aria-label="denwa project artwork">
+
+  <defs>
+    <radialGradient id="bg-denwa" cx="50%" cy="38%" r="78%">
+      <stop offset="0%" stop-color="#124a73" stop-opacity="1.000"/>
+      <stop offset="55%" stop-color="#070f16" stop-opacity="0.000"/>
+    </radialGradient>
+    <linearGradient id="fade-denwa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070f16" stop-opacity="0.000"/>
+      <stop offset="100%" stop-color="#070f16" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="grain-denwa" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+    <filter id="soft-denwa" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="glow-denwa" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="680" fill="#070f16"/>
+  <rect width="900" height="680" fill="url(#bg-denwa)"/>
+  <rect width="900" height="680" fill="url(#fade-denwa)" opacity="0.665"/>
+  <g stroke="#46b7ff" stroke-width="1" opacity="0.190">
+    <line x1="0" y1="120" x2="900" y2="120"/>
+    <line x1="0" y1="560" x2="900" y2="560"/>
+    <line x1="120" y1="0" x2="120" y2="680"/>
+    <line x1="780" y1="0" x2="780" y2="680"/>
+  </g>
+  <rect x="28" y="28" width="844" height="624" fill="none" stroke="#46b7ff" stroke-opacity="0.342"/>
+  <text x="52" y="62" font-family="monospace" font-size="15" letter-spacing="4" fill="#46b7ff" opacity="1.000">DENWA</text>
+  <text x="52" y="640" font-family="monospace" font-size="12" letter-spacing="3" fill="#ffffff" opacity="0.665">SALMAN SANUSI SANI / SELECTED WORK</text>
+
+    <circle cx="450" cy="330" r="200" fill="#46b7ff" opacity="0.190" filter="url(#soft-denwa)"/>
+    <circle cx="450" cy="330" r="250" fill="none" stroke="#46b7ff" stroke-opacity="0.285" stroke-dasharray="3 10"/>
+    <rect x="90" y="320" width="5" height="20" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="103.4" y="269.49670050654055" width="5" height="121.00659898691886" rx="2.5" fill="#46b7ff" opacity="0.859"/><rect x="116.8" y="249.45438524082482" width="5" height="161.0912295183504" rx="2.5" fill="#46b7ff" opacity="0.955"/><rect x="130.2" y="296.90197121327833" width="5" height="66.19605757344328" rx="2.5" fill="#46b7ff" opacity="0.876"/><rect x="143.6" y="286.3062802212352" width="5" height="87.38743955752956" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="157" y="312.596734211989" width="5" height="34.80653157602205" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="170.4" y="287.96794612090815" width="5" height="84.06410775818374" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="183.8" y="276.3246998091236" width="5" height="107.35060038175277" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="197.2" y="223.84105819262044" width="5" height="212.3178836147591" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="210.60000000000002" y="266.3331735975571" width="5" height="127.33365280488584" rx="2.5" fill="#46b7ff" opacity="0.668"/><rect x="224" y="295.7029771971049" width="5" height="68.59404560579026" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="237.4" y="292.43202917709687" width="5" height="75.13594164580628" rx="2.5" fill="#46b7ff" opacity="0.861"/><rect x="250.8" y="252.991181308635" width="5" height="154.01763738273002" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="264.20000000000005" y="255.89599511966793" width="5" height="148.20800976066417" rx="2.5" fill="#46b7ff" opacity="0.730"/><rect x="277.6" y="258.6567242610094" width="5" height="142.68655147798123" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="291" y="297.2865593422971" width="5" height="65.4268813154058" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="304.4" y="304.7466527374546" width="5" height="50.506694525090786" rx="2.5" fill="#46b7ff" opacity="0.915"/><rect x="317.8" y="289.36941981440503" width="5" height="81.26116037118993" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="331.20000000000005" y="244.29015082365368" width="5" height="171.41969835269265" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="344.6" y="243.26466368128638" width="5" height="173.4706726374272" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="358" y="297.55303338468457" width="5" height="64.89393323063085" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="371.40000000000003" y="317.885929533653" width="5" height="24.228140932694018" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="384.8" y="269.2246680510853" width="5" height="121.55066389782942" rx="2.5" fill="#46b7ff" opacity="0.799"/><rect x="398.2" y="272.45362766917776" width="5" height="115.09274466164443" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="411.6" y="261.5696783122164" width="5" height="136.86064337556724" rx="2.5" fill="#46b7ff" opacity="0.702"/><rect x="425" y="304.2248865567367" width="5" height="51.55022688652666" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="438.40000000000003" y="309.74741293915525" width="5" height="40.50517412168951" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="451.8" y="290.1939750591735" width="5" height="79.61204988165302" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="465.2" y="234.0808333407919" width="5" height="191.83833331841618" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="478.6" y="255.54209000036664" width="5" height="148.91581999926672" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="492" y="264.25722341053483" width="5" height="131.4855531789304" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="505.40000000000003" y="312.03885694411724" width="5" height="35.92228611176548" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="518.8" y="292.2334501417081" width="5" height="75.53309971658378" rx="2.5" fill="#46b7ff" opacity="0.940"/><rect x="532.2" y="296.8689962196666" width="5" height="66.26200756066683" rx="2.5" fill="#46b7ff" opacity="0.878"/><rect x="545.6" y="227.27545600655225" width="5" height="205.44908798689548" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="559" y="273.3221678478685" width="5" height="113.35566430426302" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="572.4000000000001" y="289.54643653227015" width="5" height="80.90712693545976" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="585.8" y="310.0639913385698" width="5" height="39.87201732286043" rx="2.5" fill="#46b7ff" opacity="0.803"/><rect x="599.2" y="302.3411811501264" width="5" height="55.317637699747294" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="612.6" y="281.5570236694692" width="5" height="96.88595266106165" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="626" y="291.49225544297974" width="5" height="77.01548911404052" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="639.4" y="286.80794270099034" width="5" height="86.38411459801938" rx="2.5" fill="#46b7ff" opacity="0.885"/><rect x="652.8000000000001" y="318.42793773535334" width="5" height="23.144124529293354" rx="2.5" fill="#46b7ff" opacity="0.886"/><rect x="666.2" y="289.0982690060236" width="5" height="81.80346198795277" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="679.6" y="295.309530721176" width="5" height="69.38093855764805" rx="2.5" fill="#46b7ff" opacity="0.991"/><rect x="693" y="237.33838778959048" width="5" height="185.32322442081903" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="706.4" y="289.22738572974356" width="5" height="81.54522854051285" rx="2.5" fill="#46b7ff" opacity="0.926"/><rect x="719.8000000000001" y="315.4158948719487" width="5" height="29.168210256102558" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="733.2" y="276.75590467163016" width="5" height="106.48819065673963" rx="2.5" fill="#46b7ff" opacity="0.888"/><rect x="746.6" y="277.9190026471822" width="5" height="104.16199470563565" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="760" y="230.59367098343716" width="5" height="198.81265803312567" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="773.4" y="280.10883526021587" width="5" height="99.78232947956829" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="786.8000000000001" y="309.86316596865584" width="5" height="40.2736680626883" rx="2.5" fill="#46b7ff" opacity="1.000"/><rect x="800.2" y="305.74579074927857" width="5" height="48.508418501442904" rx="2.5" fill="#46b7ff" opacity="0.685"/>
+    <path d="M740 150 a110 110 0 0 1 0 130" fill="none" stroke="#46b7ff" stroke-width="2" stroke-opacity="1.000"/>
+    <path d="M770 120 a150 150 0 0 1 0 190" fill="none" stroke="#46b7ff" stroke-width="1.5" stroke-opacity="0.760"/>
+    <text x="90" y="470" font-family="monospace" font-size="13" fill="#46b7ff" opacity="1.000">MISSED CALL</text>
+    <text x="90" y="495" font-family="monospace" font-size="13" fill="#fff" opacity="0.665">→ ANSWERED BY AI</text>
+<rect width="900" height="680" filter="url(#grain-denwa)" opacity="0.9"/>
+</svg>

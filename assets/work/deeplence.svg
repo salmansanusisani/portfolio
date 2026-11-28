@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680" role="img" aria-label="deeplence project artwork">
+
+  <defs>
+    <radialGradient id="bg-deeplence" cx="50%" cy="38%" r="78%">
+      <stop offset="0%" stop-color="#7a2414" stop-opacity="1.000"/>
+      <stop offset="55%" stop-color="#0b0b0a" stop-opacity="0.000"/>
+    </radialGradient>
+    <linearGradient id="fade-deeplence" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b0b0a" stop-opacity="0.000"/>
+      <stop offset="100%" stop-color="#0b0b0a" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="grain-deeplence" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+    <filter id="soft-deeplence" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="glow-deeplence" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="680" fill="#0b0b0a"/>
+  <rect width="900" height="680" fill="url(#bg-deeplence)"/>
+  <rect width="900" height="680" fill="url(#fade-deeplence)" opacity="0.665"/>
+  <g stroke="#ff5c35" stroke-width="1" opacity="0.190">
+    <line x1="0" y1="120" x2="900" y2="120"/>
+    <line x1="0" y1="560" x2="900" y2="560"/>
+    <line x1="120" y1="0" x2="120" y2="680"/>
+    <line x1="780" y1="0" x2="780" y2="680"/>
+  </g>
+  <rect x="28" y="28" width="844" height="624" fill="none" stroke="#ff5c35" stroke-opacity="0.342"/>
+  <text x="52" y="62" font-family="monospace" font-size="15" letter-spacing="4" fill="#ff5c35" opacity="1.000">DEEPLENCE</text>
+  <text x="52" y="640" font-family="monospace" font-size="12" letter-spacing="3" fill="#ffffff" opacity="0.665">SALMAN SANUSI SANI / SELECTED WORK</text>
+
+    <circle cx="600" cy="330" r="150" fill="#ff5c35" opacity="0.228" filter="url(#soft-deeplence)"/>
+    <circle cx="600" cy="330" r="90" fill="none" stroke="#ff5c35" stroke-opacity="0.608" stroke-width="1"/><circle cx="600" cy="330" r="148" fill="none" stroke="#ff5c35" stroke-opacity="0.541" stroke-width="1"/><circle cx="600" cy="330" r="206" fill="none" stroke="#ff5c35" stroke-opacity="0.475" stroke-width="2"/><circle cx="600" cy="330" r="264" fill="none" stroke="#ff5c35" stroke-opacity="0.408" stroke-width="1"/><circle cx="600" cy="330" r="322" fill="none" stroke="#ff5c35" stroke-opacity="0.342" stroke-width="1"/><circle cx="600" cy="330" r="380" fill="none" stroke="#ff5c35" stroke-opacity="0.275" stroke-width="1"/><circle cx="600" cy="330" r="438" fill="none" stroke="#ff5c35" stroke-opacity="0.209" stroke-width="1"/><line x1="690" y1="330" x2="730" y2="330" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="686.9333243660161" y1="353.2937140592269" x2="708.1836925443756" y2="358.98773305148234" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="677.9422863405995" y1="375" x2="696.9948452238572" y2="386" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="663.6396103067893" y1="393.6396103067893" x2="679.1959594928933" y2="409.1959594928933" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="645" y1="407.9422863405995" x2="656" y2="426.9948452238571" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="623.2937140592269" y1="416.93332436601617" x2="628.9877330514823" y2="438.1836925443756" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="600" y1="420" x2="600" y2="460" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="576.7062859407731" y1="416.93332436601617" x2="571.0122669485177" y2="438.1836925443756" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="555" y1="407.9422863405995" x2="544" y2="426.99484522385717" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="536.3603896932108" y1="393.6396103067893" x2="520.8040405071067" y2="409.19595949289334" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="522.0577136594005" y1="375" x2="503.00515477614283" y2="386" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="513.0666756339839" y1="353.2937140592269" x2="491.8163074556244" y2="358.98773305148234" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="510" y1="330" x2="470" y2="330" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="513.0666756339839" y1="306.70628594077317" x2="491.8163074556243" y2="301.0122669485177" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="522.0577136594005" y1="285" x2="503.0051547761429" y2="274" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="536.3603896932107" y1="266.3603896932107" x2="520.8040405071067" y2="250.8040405071067" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="555" y1="252.05771365940052" x2="544" y2="233.0051547761429" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="576.7062859407731" y1="243.06667563398383" x2="571.0122669485177" y2="221.81630745562435" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="600" y1="240" x2="600" y2="200" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="623.2937140592269" y1="243.06667563398386" x2="628.9877330514823" y2="221.81630745562435" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="645" y1="252.05771365940052" x2="656" y2="233.0051547761429" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="663.6396103067892" y1="266.3603896932107" x2="679.1959594928933" y2="250.80404050710666" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="677.9422863405995" y1="284.99999999999994" x2="696.994845223857" y2="273.99999999999994" stroke="#ff5c35" stroke-opacity="0.950"/><line x1="686.9333243660161" y1="306.7062859407731" x2="708.1836925443756" y2="301.01226694851766" stroke="#ff5c35" stroke-opacity="0.950"/>
+    <circle cx="600" cy="330" r="34" fill="none" stroke="#ff5c35" stroke-width="2"/>
+    <circle cx="600" cy="330" r="6" fill="#ff5c35" filter="url(#glow-deeplence)"/>
+    <line x1="410" y1="330" x2="790" y2="330" stroke="#ff5c35" stroke-opacity="1.000"/>
+    <line x1="600" y1="140" x2="600" y2="520" stroke="#ff5c35" stroke-opacity="0.665"/>
+    <rect x="410" y="322" width="380" height="16" fill="#ff5c35" opacity="0.152"/>
+    <rect x="142.8728308994323" y="231.57566315494478" width="13.02649511396885" height="13.02649511396885" fill="#ff5c35" opacity="0.285"/><rect x="247.3453653883189" y="482.51589107327163" width="7.702665705233812" height="7.702665705233812" fill="#ff5c35" opacity="0.773"/><rect x="112.8018053714186" y="204.04162912629545" width="21.75415249913931" height="21.75415249913931" fill="#ff5c35" opacity="0.434"/><rect x="169.04656655155122" y="266.24834964983165" width="16.366854276508093" height="16.366854276508093" fill="#ff5c35" opacity="0.716"/><rect x="176.3344277907163" y="320.70659211836755" width="19.36889699101448" height="19.36889699101448" fill="#ff5c35" opacity="0.531"/><rect x="117.898607281968" y="432.4419436138123" width="21.45744040980935" height="21.45744040980935" fill="#ff5c35" opacity="0.255"/><rect x="156.83430747129023" y="165.15720679424703" width="17.523141004145145" height="17.523141004145145" fill="#ff5c35" opacity="0.266"/><rect x="169.52522872947156" y="516.5717553626746" width="22.134771090000868" height="22.134771090000868" fill="#ff5c35" opacity="0.782"/><rect x="302.80055177398026" y="130.75307703576982" width="13.246494218707085" height="13.246494218707085" fill="#ff5c35" opacity="0.817"/><rect x="97.00988884083927" y="204.3155040126294" width="23.190296817570925" height="23.190296817570925" fill="#ff5c35" opacity="0.362"/><rect x="152.20370360650122" y="493.36113094352186" width="21.01607608050108" height="21.01607608050108" fill="#ff5c35" opacity="0.941"/><rect x="249.60669985972345" y="178.03792039863765" width="15.241884108632803" height="15.241884108632803" fill="#ff5c35" opacity="0.679"/><rect x="215.57167892344296" y="291.5899958368391" width="11.076828300952911" height="11.076828300952911" fill="#ff5c35" opacity="0.697"/><rect x="190.20136582665145" y="130.77512207441032" width="21.179127994924784" height="21.179127994924784" fill="#ff5c35" opacity="0.332"/><rect x="97.82570422627032" y="414.5243732538074" width="14.011827357113361" height="14.011827357113361" fill="#ff5c35" opacity="0.671"/><rect x="151.52212007902563" y="547.7189883124083" width="8.858664523810148" height="8.858664523810148" fill="#ff5c35" opacity="0.353"/><rect x="98.86625406332314" y="336.95941395126283" width="11.56259699165821" height="11.56259699165821" fill="#ff5c35" opacity="0.474"/><rect x="251.1006627511233" y="335.2015351038426" width="10.049483258277178" height="10.049483258277178" fill="#ff5c35" opacity="0.640"/><rect x="132.90898852981627" y="382.13509290479124" width="13.69942071288824" height="13.69942071288824" fill="#ff5c35" opacity="0.341"/><rect x="104.98309827409685" y="417.1792901586741" width="25.628239776939154" height="25.628239776939154" fill="#ff5c35" opacity="0.248"/><rect x="146.57069076783955" y="271.9705843087286" width="21.941654294729233" height="21.941654294729233" fill="#ff5c35" opacity="0.488"/><rect x="160.19087287597358" y="539.2176679056138" width="17.024568174034357" height="17.024568174034357" fill="#ff5c35" opacity="0.762"/><rect x="275.7052044663578" y="124.79863657616079" width="18.928038276731968" height="18.928038276731968" fill="#ff5c35" opacity="0.518"/><rect x="125.93171208165586" y="279.97534449212253" width="23.91639355942607" height="23.91639355942607" fill="#ff5c35" opacity="0.597"/><rect x="300.98937136121094" y="380.5999473389238" width="24.237010464072227" height="24.237010464072227" fill="#ff5c35" opacity="0.401"/><rect x="223.56055821292102" y="310.1886327844113" width="8.175244558602571" height="8.175244558602571" fill="#ff5c35" opacity="0.747"/>
+    <text x="90" y="470" font-family="monospace" font-size="13" fill="#ff5c35" opacity="1.000">C2PA</text>
+    <text x="90" y="495" font-family="monospace" font-size="13" fill="#fff" opacity="0.665">ELA / FFT / NOISE</text>
+    <text x="90" y="520" font-family="monospace" font-size="13" fill="#fff" opacity="0.665">RISK 0.87</text>
+<rect width="900" height="680" filter="url(#grain-deeplence)" opacity="0.9"/>
+</svg>

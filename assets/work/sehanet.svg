@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="680" viewBox="0 0 900 680" role="img" aria-label="sehanet project artwork">
+
+  <defs>
+    <radialGradient id="bg-sehanet" cx="50%" cy="38%" r="78%">
+      <stop offset="0%" stop-color="#0f5a50" stop-opacity="1.000"/>
+      <stop offset="55%" stop-color="#08100f" stop-opacity="0.000"/>
+    </radialGradient>
+    <linearGradient id="fade-sehanet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#08100f" stop-opacity="0.000"/>
+      <stop offset="100%" stop-color="#08100f" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="grain-sehanet" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
+      <feColorMatrix in="n" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+    </filter>
+    <filter id="soft-sehanet" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="glow-sehanet" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="680" fill="#08100f"/>
+  <rect width="900" height="680" fill="url(#bg-sehanet)"/>
+  <rect width="900" height="680" fill="url(#fade-sehanet)" opacity="0.665"/>
+  <g stroke="#37d6c0" stroke-width="1" opacity="0.190">
+    <line x1="0" y1="120" x2="900" y2="120"/>
+    <line x1="0" y1="560" x2="900" y2="560"/>
+    <line x1="120" y1="0" x2="120" y2="680"/>
+    <line x1="780" y1="0" x2="780" y2="680"/>
+  </g>
+  <rect x="28" y="28" width="844" height="624" fill="none" stroke="#37d6c0" stroke-opacity="0.342"/>
+  <text x="52" y="62" font-family="monospace" font-size="15" letter-spacing="4" fill="#37d6c0" opacity="1.000">SEHANET</text>
+  <text x="52" y="640" font-family="monospace" font-size="12" letter-spacing="3" fill="#ffffff" opacity="0.665">SALMAN SANUSI SANI / SELECTED WORK</text>
+
+    <circle cx="130" cy="90" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="202" cy="90" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="274" cy="90" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="346" cy="90" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="418" cy="90" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="490" cy="90" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="562" cy="90" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="634" cy="90" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="706" cy="90" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="778" cy="90" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="130" cy="166" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="202" cy="166" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="274" cy="166" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="346" cy="166" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="418" cy="166" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="490" cy="166" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="562" cy="166" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="634" cy="166" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="706" cy="166" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="778" cy="166" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="130" cy="242" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="202" cy="242" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="274" cy="242" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="346" cy="242" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="418" cy="242" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="490" cy="242" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="562" cy="242" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="634" cy="242" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="706" cy="242" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="778" cy="242" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="130" cy="318" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="202" cy="318" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="274" cy="318" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="346" cy="318" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="418" cy="318" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="490" cy="318" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="562" cy="318" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="634" cy="318" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="706" cy="318" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="778" cy="318" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="130" cy="394" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="202" cy="394" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="274" cy="394" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="346" cy="394" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="418" cy="394" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="490" cy="394" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="562" cy="394" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="634" cy="394" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="706" cy="394" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="778" cy="394" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="130" cy="470" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="202" cy="470" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="274" cy="470" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="346" cy="470" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="418" cy="470" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="490" cy="470" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="562" cy="470" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="634" cy="470" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="706" cy="470" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="778" cy="470" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="130" cy="546" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="202" cy="546" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="274" cy="546" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="346" cy="546" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="418" cy="546" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="490" cy="546" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="562" cy="546" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="634" cy="546" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="706" cy="546" r="1.6" fill="#37d6c0" opacity="0.342"/><circle cx="778" cy="546" r="1.6" fill="#37d6c0" opacity="0.342"/>
+    <rect x="80" y="280" width="740" height="160" fill="#37d6c0" opacity="0.076"/>
+    <polyline points="80,360 88,363.220494921127 96,366.2046997807463 104,368.73366129152134 112,370.6218277026913 120,371.73066286737225 128,371.9788107407073 136,371.3480645322219 144,369.8847025513216 152,367.6960927339738 160,364.9428149789279 168,361.82687928341136 176,358.57690412227953 184,355.4313425437533 192,352.6209866953347 200,350.3520344355967 208,348.7909604468916 216,348.05230186647395 224,348.19025461319325 232,349.1946969933949 240,350.9919323369673 248,353.45009617578444 256,356.3888312359193 264,359.592520382391 272,362.82610660563694 280,365.85233932576364 288,368.44918164065257 296,370.4261013354303 304,371.63805037005477 312,371.99610715981646 320,371.474000816871 328,370.1100386644435 336,368.0042956005805 344,365.3112715298822 352,362.22855559280436 360,358.9823289062939 368,355.81076949025453 376,352.94657697249033 384,350.5998992472746 392,348.94291377105736 400,348.0971947768935 408,348.1247932842825 416,349.0236843706059 424,350.72791574117684 432,413.11244669720884 440,236.0023224630953 448,239.1855107459141 456,242.42845869942283 464,245.49322886674997 472,428.1549568251652 480,370.21834965279976 488,371.53201471277714 496,371.9995674414124 504,371.58670315395585 512,370.3237140043361 520,368.30326642773053 528,365.67360213662164 536,362.62766151821967 544,359.38892745751525 552,356.1950282349912 560,353.28030256634884 568,350.85860600000217 576,349.10762017949634 584,348.1558162117139 592,348.07302864805104 600,348.86533167244187 608,350.4745934340526 616,352.78274122358056 624,355.6204245540621 632,358.7794405296317 640,362.0280098438622 648,295.1277825965453 656,297.85132619973103 664,299.9988122726033 672,371.41267819554184 680,371.98918759445615 688,371.6860415542213 696,370.5254821209348 704,368.59266038677066 712,366.02938889223407 720,363.02373673662146 728,359.79623081102085 736,356.5836755794521 744,353.62177856260877 752,351.1278563051306 760,349.2848897022052 768,348.2280985578152 776,348.03502040908603 784,348.719821540628 792,350.2322575939014 800,352.4613600324523 808,355.2435779843769 816,358.3747780890928" fill="none" stroke="#37d6c0" stroke-width="2.5" filter="url(#glow-sehanet)"/>
+    <circle cx="700" cy="240" r="90" fill="none" stroke="#37d6c0" stroke-opacity="0.570"/>
+    <circle cx="700" cy="240" r="60" fill="none" stroke="#37d6c0" stroke-opacity="0.950"/>
+    <text x="670" y="250" font-family="monospace" font-size="34" fill="#37d6c0">+</text>
+    <text x="80" y="500" font-family="monospace" font-size="13" fill="#37d6c0" opacity="1.000">RENEWALS</text>
+    <text x="80" y="525" font-family="monospace" font-size="13" fill="#fff" opacity="0.665">COMMISSIONS / PAYOUTS</text>
+<rect width="900" height="680" filter="url(#grain-sehanet)" opacity="0.9"/>
+</svg>
