@@ -427,7 +427,16 @@ body.menu-open .mobile-menu {
 }
 
 .hero-type-line--2 {
-  color: rgba(38, 37, 33, 0.3);
+  background: linear-gradient(
+    to bottom,
+    rgba(38, 37, 33, 0.6) 0%,
+    rgba(38, 37, 33, 0.42) 42%,
+    rgba(38, 37, 33, 0.06) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
 }
 
 .hero-figure {
@@ -454,6 +463,8 @@ body.menu-open .mobile-menu {
   object-fit: contain;
   object-position: center bottom;
   filter: contrast(1.04);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 58%, rgba(0, 0, 0, 0.5) 80%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 58%, rgba(0, 0, 0, 0.5) 80%, transparent 100%);
 }
 
 .hero-inner {
@@ -1940,10 +1951,6 @@ body.menu-open .mobile-menu {
   .hero-figure {
     width: 140vw;
     height: 78svh;
-  }
-  .hero-portrait {
-    -webkit-mask-image: linear-gradient(to bottom, #000 62%, rgba(0, 0, 0, 0.45) 84%, transparent 99%);
-    mask-image: linear-gradient(to bottom, #000 62%, rgba(0, 0, 0, 0.45) 84%, transparent 99%);
   }
   .hero-foot {
     flex-direction: column;
