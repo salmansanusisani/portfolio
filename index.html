@@ -3,16 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Salman Sanusi Sani — Software &amp; Security</title>
-  <meta name="description" content="Salman Sanusi Sani — software developer and cybersecurity enthusiast building tools, breaking things responsibly, and automating everything in between. Selected work, hackathons and a playable chessboard.">
+  <title>Salman Sanusi Sani — Software & Security</title>
+  <meta name="description" content="Software developer, designer and cybersecurity enthusiast. Selected work, a playable chessboard and a quiet philosophy.">
   <meta name="author" content="Salman Sanusi Sani">
   <meta name="theme-color" content="#f6f3ec">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/portrait-cutout.webp" as="image">
   <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="styles.css">
-  <meta property="og:title" content="Salman Sanusi Sani — Software &amp; Security">
-  <meta property="og:description" content="Not your average nerd. Software developer &amp; cybersecurity enthusiast. Selected work, hackathons and a playable chessboard.">
+  <meta property="og:title" content="Salman Sanusi Sani — Software & Security">
+  <meta property="og:description" content="Software developer, designer and cybersecurity enthusiast. Selected work, a playable chessboard and a quiet philosophy.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/portrait-cutout.png">
 </head>
@@ -24,18 +23,15 @@
   <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
 
   <header class="site-header" id="site-header">
-    <a class="brand" href="#top" aria-label="Salman Sanusi Sani — back to top">
+    <a class="brand" href="index.html" aria-label="Salman Sanusi Sani — home">
       <span class="brand-mark">SSS</span><span class="brand-dot">.</span>
     </a>
     <nav class="nav" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#chess">Chess</a>
-      <a href="#journey">Journey</a>
+      <a href="about.html">About</a><a href="work.html">Work</a><a href="philosophy.html">Philosophy</a><a href="contact.html">Contact</a>
     </nav>
     <div class="header-right">
       <span class="header-time" id="header-time">--:-- WAT</span>
-      <a class="header-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+      <a class="header-cta" href="contact.html">Let's talk <span aria-hidden="true">↗</span></a>
       <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
         <span></span><span></span>
       </button>
@@ -48,11 +44,7 @@
       <button class="menu-close" id="menu-close" aria-label="Close menu">Close <span aria-hidden="true">✕</span></button>
     </div>
     <nav class="mobile-nav" aria-label="Mobile">
-      <a href="#about"><span>About</span><span>01</span></a>
-      <a href="#work"><span>Work</span><span>02</span></a>
-      <a href="#chess"><span>Chess</span><span>03</span></a>
-      <a href="#journey"><span>Journey</span><span>04</span></a>
-      <a href="#contact"><span>Contact</span><span>05</span></a>
+      <a href="about.html"><span>About</span><span>01</span></a><a href="work.html"><span>Work</span><span>02</span></a><a href="philosophy.html"><span>Philosophy</span><span>03</span></a><a href="contact.html"><span>Contact</span><span>04</span></a>
     </nav>
     <div class="mobile-menu-foot">
       <a href="mailto:salmansanusi90@gmail.com">salmansanusi90@gmail.com</a>
@@ -66,7 +58,7 @@
   </div>
 
   <main id="main">
-    <section class="hero" id="top" aria-label="Introduction">
+<section class="hero" id="top" aria-label="Introduction">
       <h1 class="hero-type" aria-label="Explore my portfolio">
         <span class="hero-type-line hero-type-line--1" aria-hidden="true">EXPLORE MY</span>
         <span class="hero-type-line hero-type-line--2" aria-hidden="true">PORTFOLIO</span>
@@ -82,8 +74,7 @@
         <div class="hero-foot">
           <div class="hero-foot-left">
             <div class="hero-meta">
-              <span>Based in Abuja, Nigeria</span>
-              <span id="local-time">--:-- WAT</span>
+                <span id="local-time">--:-- WAT</span>
             </div>
             <a class="hero-scroll" href="#about" aria-label="Scroll to about">
               <span>Scroll to explore</span>
@@ -127,355 +118,6 @@
       </div>
     </div>
 
-    <section class="section about" id="about">
-      <div class="section-head reveal">
-        <span class="label">(01) About</span>
-        <span class="label">The short version</span>
-      </div>
-      <div class="about-grid">
-        <div class="about-statement reveal">
-          <h2>I build tools, <em>break things</em> responsibly, and automate everything in between.</h2>
-        </div>
-        <div class="about-copy reveal" style="--d:120ms">
-          <p>I'm Salman — a software developer with a deep interest in cybersecurity, based in Nigeria. My daily driver is Kali Linux with Zsh, but I care less about the aesthetic and more about what the machine can be made to do.</p>
-          <p>I like the full loop: understand the problem, build the thing, try to break it, then make it hold. Lately I've been exploring <strong>machine learning, AI, networking and network security</strong> — usually by turning the idea into something I can actually run, test and ship.</p>
-          <p>Outside the terminal you'll find me on chess.com, pretending the next move is obvious.</p>
-          <div class="chip-row">
-            <span class="chip">Currently exploring: AI / ML</span>
-            <span class="chip">Networking</span>
-            <span class="chip">Network security</span>
-            <span class="chip">Open source</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="stats reveal">
-        <div class="stat">
-          <span class="stat-value"><span class="stat-num" data-count="30">30</span><span class="stat-suffix">+</span></span>
-          <span class="stat-label">Public repositories</span>
-        </div>
-        <div class="stat">
-          <span class="stat-value"><span class="stat-num" data-count="6">6</span></span>
-          <span class="stat-label">Hackathons shipped</span>
-        </div>
-        <div class="stat">
-          <span class="stat-value"><span class="stat-num" data-count="10">10</span><span class="stat-suffix">+</span></span>
-          <span class="stat-label">Tools &amp; products</span>
-        </div>
-        <div class="stat">
-          <span class="stat-value"><span class="stat-num" data-count="1">1</span></span>
-          <span class="stat-label">Side quest: chess</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section capabilities" id="capabilities">
-      <div class="section-head reveal">
-        <span class="label">(02) Capabilities</span>
-        <span class="label">What I work with</span>
-      </div>
-      <h2 class="section-title reveal">The toolkit<span class="accent">.</span></h2>
-      <div class="cap-grid">
-        <article class="cap reveal">
-          <span class="cap-num">01</span>
-          <h3>Engineering</h3>
-          <p>Clear, maintainable code across the stack — with an eye on the edges.</p>
-          <div class="cap-tags">
-            <span>Python</span><span>JavaScript</span><span>TypeScript</span><span>HTML</span><span>CSS</span><span>Bash / Zsh</span><span>SQL</span>
-          </div>
-        </article>
-        <article class="cap reveal" style="--d:60ms">
-          <span class="cap-num">02</span>
-          <h3>Backend</h3>
-          <p>APIs and services built to be fast, observable and hard to surprise.</p>
-          <div class="cap-tags">
-            <span>FastAPI</span><span>Node.js / Express</span><span>SQLAlchemy</span><span>REST</span><span>WebSockets</span><span>JWT</span>
-          </div>
-        </article>
-        <article class="cap reveal" style="--d:120ms">
-          <span class="cap-num">03</span>
-          <h3>Frontend</h3>
-          <p>Interfaces that feel considered — motion, rhythm and real responsiveness.</p>
-          <div class="cap-tags">
-            <span>React</span><span>Vite</span><span>Responsive UI</span><span>GSAP / CSS motion</span><span>Accessibility</span>
-          </div>
-        </article>
-        <article class="cap reveal" style="--d:180ms">
-          <span class="cap-num">04</span>
-          <h3>AI / ML</h3>
-          <p>Practical systems that use models where they genuinely help.</p>
-          <div class="cap-tags">
-            <span>Gemini</span><span>Hugging Face</span><span>OpenCV</span><span>RAG</span><span>fastembed</span><span>Vision Transformers</span>
-          </div>
-        </article>
-        <article class="cap reveal" style="--d:240ms">
-          <span class="cap-num">05</span>
-          <h3>Security</h3>
-          <p>Offensive curiosity, defensive habits, evidence over vibes.</p>
-          <div class="cap-tags">
-            <span>Kali Linux</span><span>Nmap</span><span>ELA / FFT / noise</span><span>C2PA</span><span>Network security</span>
-          </div>
-        </article>
-        <article class="cap reveal" style="--d:300ms">
-          <span class="cap-num">06</span>
-          <h3>Data &amp; Ops</h3>
-          <p>The unglamorous plumbing that makes the rest of it hold together.</p>
-          <div class="cap-tags">
-            <span>MySQL</span><span>SQLite</span><span>Firestore</span><span>Git</span><span>Docker</span><span>Remotion</span><span>Paystack</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section work" id="work">
-      <div class="section-head reveal">
-        <span class="label">(03) Selected work</span>
-        <span class="label">10 projects / 2024—2026</span>
-      </div>
-      <div class="work-heading reveal">
-        <h2 class="section-title">Things I've <em>built</em><span class="accent">.</span></h2>
-        <p class="work-lede">Hackathon builds, client work and open-source experiments — mostly at the intersection of software, security and AI.</p>
-      </div>
-
-      <div class="work-filters reveal" role="group" aria-label="Filter projects">
-        <button class="filter is-active" data-filter="all" aria-pressed="true">All</button>
-        <button class="filter" data-filter="ai" aria-pressed="false">AI</button>
-        <button class="filter" data-filter="security" aria-pressed="false">Security</button>
-        <button class="filter" data-filter="web" aria-pressed="false">Web</button>
-        <button class="filter" data-filter="product" aria-pressed="false">Product</button>
-      </div>
-
-      <div class="work-grid">
-        <article class="project project--feature reveal" data-cat="ai security">
-          <a class="project-media" href="https://github.com/salmansanusisani/deeplence" target="_blank" rel="noopener" aria-label="DeepLence repository">
-            <img src="assets/work/deeplence.svg" alt="Abstract forensic scan artwork for DeepLence" width="900" height="680" loading="lazy">
-            <span class="project-index">01 / 10</span>
-            <span class="project-badge">OpenAI Build Week 2026</span>
-          </a>
-          <div class="project-body">
-            <div class="project-top">
-              <h3>DeepLence</h3>
-              <span class="project-year">2026</span>
-            </div>
-            <p>An explainable digital-media forensics platform. Instead of one confidence score, it fuses C2PA provenance, metadata, ELA, FFT, noise residuals and model signals into a report you can actually argue with.</p>
-            <ul class="tags">
-              <li>Python</li><li>FastAPI</li><li>OpenCV</li><li>Hugging Face</li><li>C2PA</li>
-            </ul>
-            <a class="project-link" href="https://github.com/salmansanusisani/deeplence" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="project reveal" data-cat="ai">
-          <a class="project-media" href="https://github.com/salmansanusisani/colonyv" target="_blank" rel="noopener" aria-label="ColonyV repository">
-            <img src="assets/work/colonyv.svg" alt="Abstract agent network artwork for ColonyV" width="900" height="680" loading="lazy">
-            <span class="project-index">02 / 10</span>
-            <span class="project-badge">All Things Agentic</span>
-          </a>
-          <div class="project-body">
-            <div class="project-top">
-              <h3>ColonyV</h3>
-              <span class="project-year">2026</span>
-            </div>
-            <p>An autonomous editorial newsroom. Seven agents discover, verify, script, illustrate, produce and publish story-specific short-form video — with Gemini and Google ADK making the editorial calls.</p>
-            <ul class="tags">
-              <li>Python</li><li>Gemini</li><li>Google ADK</li><li>Firestore</li><li>Remotion</li>
-            </ul>
-            <a class="project-link" href="https://github.com/salmansanusisani/colonyv" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="project reveal" data-cat="product">
-          <a class="project-media" href="https://github.com/salmansanusisani/mahoraga" target="_blank" rel="noopener" aria-label="Mahoraga repository">
-            <img src="assets/work/mahoraga.svg" alt="Abstract chessboard and wheel artwork for Mahoraga" width="900" height="680" loading="lazy">
-            <span class="project-index">03 / 10</span>
-            <span class="project-badge">Cursed chess</span>
-          </a>
-          <div class="project-body">
-            <div class="project-top">
-              <h3>Mahoraga</h3>
-              <span class="project-year">2026</span>
-            </div>
-            <p>A Jujutsu Kaisen fan chess game with a 13-character roster, graded opponents, a cinematic Domain Expansion — and an adaptive Mahoraga that starts weak and remembers how you beat it.</p>
-            <ul class="tags">
-              <li>Python</li><li>FastAPI</li><li>python-chess</li><li>Stockfish</li><li>SQLite</li>
-            </ul>
-            <a class="project-link" href="https://github.com/salmansanusisani/mahoraga" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="project reveal" data-cat="web product">
-          <a class="project-media" href="https://github.com/salmansanusisani/sehanetV" target="_blank" rel="noopener" aria-label="SehaNet repository">
-            <img src="assets/work/sehanet.svg" alt="Abstract health pulse artwork for SehaNet" width="900" height="680" loading="lazy">
-            <span class="project-index">04 / 10</span>
-            <span class="project-badge">Health ops platform</span>
-          </a>
-          <div class="project-body">
-            <div class="project-top">
-              <h3>SehaNet</h3>
-              <span class="project-year">2026</span>
-            </div>
-            <p>A full enrollment and commission platform: auth, agent management, WellaHealth renewals through Paystack, a commission engine and weekly payouts with real transfers.</p>
-            <ul class="tags">
-              <li>JavaScript</li><li>Node / Express</li><li>MySQL</li><li>Paystack</li><li>JWT</li>
-            </ul>
-            <a class="project-link" href="https://github.com/salmansanusisani/sehanetV" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="project reveal" data-cat="ai security">
-          <a class="project-media" href="https://github.com/salmansanusisani/sudo_x" target="_blank" rel="noopener" aria-label="SUDO X repository">
-            <img src="assets/work/sudox.svg" alt="Abstract orbit and aperture artwork for SUDO X" width="900" height="680" loading="lazy">
-            <span class="project-index">05 / 10</span>
-            <span class="project-badge">Nebius × NVIDIA</span>
-          </a>
-          <div class="project-body">
-            <div class="project-top">
-              <h3>SUDO X</h3>
-              <span class="project-year">2026</span>
-            </div>
-            <p>A local-first personal operator for Kali Linux. It understands its machine, runs scoped security checks, writes and tests code, and keeps every action accountable.</p>
-            <ul class="tags">
-              <li>Python</li><li>React</li><li>FastAPI</li><li>Nmap</li><li>Local-first</li>
-            </ul>
-            <a class="project-link" href="https://github.com/salmansanusisani/sudo_x" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="project reveal" data-cat="ai">
-          <a class="project-media" href="https://github.com/salmansanusisani/blast-radius" target="_blank" rel="noopener" aria-label="Blast Radius repository">
-            <img src="assets/work/blastradius.svg" alt="Abstract lineage graph artwork for Blast Radius" width="900" height="680" loading="lazy">
-            <span class="project-index">06 / 10</span>
-            <span class="project-badge">DataHub Hackathon</span>
-          </a>
-          <div class="project-body">
-            <div class="project-top">
-              <h3>Blast Radius</h3>
-              <span class="project-year">2026</span>
-            </div>
-            <p>Rename a column and this agent traces the lineage, rewrites downstream dbt SQL with a real AST, suggests safe Python and YAML fixes, then opens a labelled pull request.</p>
-            <ul class="tags">
-              <li>Python</li><li>DataHub</li><li>SQL AST</li><li>Groq</li><li>GitHub API</li>
-            </ul>
-            <a class="project-link" href="https://github.com/salmansanusisani/blast-radius" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="project reveal" data-cat="ai">
-          <a class="project-media" href="https://github.com/salmansanusisani/denwa" target="_blank" rel="noopener" aria-label="Denwa repository">
-            <img src="assets/work/denwa.svg" alt="Abstract voice waveform artwork for Denwa" width="900" height="680" loading="lazy">
-            <span class="project-index">07 / 10</span>
-            <span class="project-badge">CALL-E Hackathon</span>
-          </a>
-          <div class="project-body">
-            <div class="project-top">
-              <h3>Denwa</h3>
-              <span class="project-year">2026</span>
-            </div>
-            <p>Turns a missed call into a handled one. A voice agent calls the customer back and answers using only the business's verified knowledge — RAG runs before the call is placed.</p>
-            <ul class="tags">
-              <li>Python</li><li>FastAPI</li><li>React</li><li>RAG</li><li>CALL-E</li><li>Telnyx</li>
-            </ul>
-            <a class="project-link" href="https://github.com/salmansanusisani/denwa" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="project reveal" data-cat="web">
-          <a class="project-media" href="https://github.com/salmansanusisani/udp" target="_blank" rel="noopener" aria-label="UDP Consult repository">
-            <img src="assets/work/udp.svg" alt="Abstract architectural artwork for UDP Consult" width="900" height="680" loading="lazy">
-            <span class="project-index">08 / 10</span>
-            <span class="project-badge">Real estate · Abuja</span>
-          </a>
-          <div class="project-body">
-            <div class="project-top">
-              <h3>UDP Consult</h3>
-              <span class="project-year">2026</span>
-            </div>
-            <p>A layered, scroll-driven real estate concept for Abuja — sourced architectural photography, parallax clouds, hand-traced masks and no build step.</p>
-            <ul class="tags">
-              <li>HTML</li><li>CSS</li><li>GSAP</li><li>Responsive</li><li>GitHub Pages</li>
-            </ul>
-            <a class="project-link" href="https://github.com/salmansanusisani/udp" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="project reveal" data-cat="web">
-          <a class="project-media" href="https://github.com/salmansanusisani/mandrhomes" target="_blank" rel="noopener" aria-label="MandrHomes repository">
-            <img src="assets/work/mandrhomes.svg" alt="Abstract stacked architecture artwork for MandrHomes" width="900" height="680" loading="lazy">
-            <span class="project-index">09 / 10</span>
-            <span class="project-badge">Property platform</span>
-          </a>
-          <div class="project-body">
-            <div class="project-top">
-              <h3>MandrHomes</h3>
-              <span class="project-year">2026</span>
-            </div>
-            <p>A TypeScript property platform in active development — typed data, clean architecture and an interface built to scale with the listings.</p>
-            <ul class="tags">
-              <li>TypeScript</li><li>Web</li><li>Product</li>
-            </ul>
-            <a class="project-link" href="https://github.com/salmansanusisani/mandrhomes" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="project reveal" data-cat="product security">
-          <a class="project-media" href="https://github.com/salmansanusisani/kali-app-uninstaller" target="_blank" rel="noopener" aria-label="Kali Uninstaller repository">
-            <img src="assets/work/kaliuninstaller.svg" alt="Abstract package grid artwork for Kali Uninstaller" width="900" height="680" loading="lazy">
-            <span class="project-index">10 / 10</span>
-            <span class="project-badge">Open source · GTK</span>
-          </a>
-          <div class="project-body">
-            <div class="project-top">
-              <h3>Kali Uninstaller</h3>
-              <span class="project-year">2026</span>
-            </div>
-            <p>A small GTK app that lists manually installed desktop apps with their icons, then removes them safely through APT's own confirmation screen. Packaged as a .deb.</p>
-            <ul class="tags">
-              <li>Python</li><li>GTK</li><li>APT</li><li>pkexec</li><li>Debian</li>
-            </ul>
-            <a class="project-link" href="https://github.com/salmansanusisani/kali-app-uninstaller" target="_blank" rel="noopener">View repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-      </div>
-
-      <div class="work-more reveal">
-        <a class="btn btn--ink" href="https://github.com/salmansanusisani?tab=repositories" target="_blank" rel="noopener">More on GitHub <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-
-    <section class="section process" id="process">
-      <div class="section-head reveal">
-        <span class="label">(04) How I work</span>
-        <span class="label">A loop, not a line</span>
-      </div>
-      <h2 class="section-title process-title reveal">Build it. Break it. <em>Make it hold.</em></h2>
-      <div class="process-grid">
-        <article class="step reveal">
-          <span class="step-num">01</span>
-          <h3>Scope</h3>
-          <p>Understand the problem, the constraints and what "done" actually means. Threat-model early — it's cheaper than being surprised later.</p>
-          <span class="step-meta">Research / constraints / risk</span>
-        </article>
-        <article class="step reveal" style="--d:80ms">
-          <span class="step-num">02</span>
-          <h3>Build</h3>
-          <p>Ship small vertical slices. Type the edges, keep the core honest, and make it run before making it clever.</p>
-          <span class="step-meta">Slices / tests / feedback</span>
-        </article>
-        <article class="step reveal" style="--d:160ms">
-          <span class="step-num">03</span>
-          <h3>Break</h3>
-          <p>Test it, probe it, review it. If it can fail quietly, it will. The goal is to find the failure before someone else does.</p>
-          <span class="step-meta">Probe / harden / verify</span>
-        </article>
-        <article class="step reveal" style="--d:240ms">
-          <span class="step-num">04</span>
-          <h3>Ship</h3>
-          <p>Document, automate and hand off. Leave the next person — often future me — a clean trail to follow.</p>
-          <span class="step-meta">Docs / automation / handoff</span>
-        </article>
-      </div>
-    </section>
-
     <section class="section chess" id="chess">
       <div class="section-head reveal">
         <span class="label">(05) Chess</span>
@@ -505,10 +147,10 @@
             <div class="promo" id="chess-promo" aria-hidden="true">
               <div class="promo-inner">
                 <span>Promote to</span>
-                <button type="button" data-piece="q" aria-label="Queen">♛</button>
-                <button type="button" data-piece="r" aria-label="Rook">♜</button>
-                <button type="button" data-piece="b" aria-label="Bishop">♝</button>
-                <button type="button" data-piece="n" aria-label="Knight">♞</button>
+                <button type="button" data-piece="q" aria-label="Queen"><img src="assets/chess/wq.png" alt=""></button>
+                <button type="button" data-piece="r" aria-label="Rook"><img src="assets/chess/wr.png" alt=""></button>
+                <button type="button" data-piece="b" aria-label="Bishop"><img src="assets/chess/wb.png" alt=""></button>
+                <button type="button" data-piece="n" aria-label="Knight"><img src="assets/chess/wn.png" alt=""></button>
               </div>
             </div>
           </div>
@@ -537,118 +179,53 @@
       </div>
     </section>
 
-    <section class="section journey" id="journey">
+    
+    <section class="section explore" id="explore">
       <div class="section-head reveal">
-        <span class="label">(06) Journey</span>
-        <span class="label">Selected history</span>
+        <span class="label">(04) Explore</span>
+        <span class="label">Four ways in</span>
       </div>
-      <h2 class="section-title reveal">A few places<br><em>I've been.</em></h2>
-      <ol class="timeline">
-        <li class="tl-item reveal">
-          <span class="tl-year">2026</span>
-          <div class="tl-main">
-            <h3>OpenAI Build Week — DeepLence</h3>
-            <p>Built an explainable media-forensics platform that fuses provenance, metadata, frequency and model signals into one evidence-based report.</p>
-          </div>
-          <span class="tl-tag">Hackathon</span>
-        </li>
-        <li class="tl-item reveal">
-          <span class="tl-year">2026</span>
-          <div class="tl-main">
-            <h3>All Things Agentic — ColonyV</h3>
-            <p>Seven autonomous agents that discover, verify, script, produce and publish short-form video, end to end.</p>
-          </div>
-          <span class="tl-tag">Hackathon</span>
-        </li>
-        <li class="tl-item reveal">
-          <span class="tl-year">2026</span>
-          <div class="tl-main">
-            <h3>CALL-E: Your Code Is Calling — Denwa</h3>
-            <p>A voice agent that turns missed calls into answered ones using a business's own verified knowledge.</p>
-          </div>
-          <span class="tl-tag">Hackathon</span>
-        </li>
-        <li class="tl-item reveal">
-          <span class="tl-year">2026</span>
-          <div class="tl-main">
-            <h3>Nebius × NVIDIA Global AI — SUDO X</h3>
-            <p>A local-first personal operator for Kali Linux with scoped security checks and accountable actions.</p>
-          </div>
-          <span class="tl-tag">Hackathon</span>
-        </li>
-        <li class="tl-item reveal">
-          <span class="tl-year">2026</span>
-          <div class="tl-main">
-            <h3>Build with DataHub — Blast Radius</h3>
-            <p>A schema-change agent that traces lineage, rewrites SQL with an AST and opens the fix as a pull request.</p>
-          </div>
-          <span class="tl-tag">Hackathon</span>
-        </li>
-        <li class="tl-item reveal">
-          <span class="tl-year">2026</span>
-          <div class="tl-main">
-            <h3>WeAreDevelopers × BAND — LEGION</h3>
-            <p>A four-seat agent factory exploring coordinated, persistent AI engineering teams.</p>
-          </div>
-          <span class="tl-tag">Hackathon</span>
-        </li>
-        <li class="tl-item reveal">
-          <span class="tl-year">2024 → Now</span>
-          <div class="tl-main">
-            <h3>Independent builder</h3>
-            <p>Shipping web experiences, Python tools and open-source experiments — from real-estate sites to GTK utilities.</p>
-          </div>
-          <span class="tl-tag">Freelance / OSS</span>
-        </li>
-      </ol>
+      <div class="explore-grid">
+        <a class="explore-card reveal" href="about.html">
+          <span class="explore-num">01</span>
+          <h3>About</h3>
+          <p>Who I am, what I do, and what I am learning next.</p>
+          <span class="explore-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="explore-card reveal" href="work.html" style="--d:60ms">
+          <span class="explore-num">02</span>
+          <h3>Work</h3>
+          <p>Selected builds, experiments and things that shipped.</p>
+          <span class="explore-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="explore-card reveal" href="philosophy.html" style="--d:120ms">
+          <span class="explore-num">03</span>
+          <h3>Philosophy</h3>
+          <p>Why I keep things minimal, clear and quietly considered.</p>
+          <span class="explore-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="explore-card reveal" href="contact.html" style="--d:180ms">
+          <span class="explore-num">04</span>
+          <h3>Contact</h3>
+          <p>Open for select work, collaborations and good problems.</p>
+          <span class="explore-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
     </section>
 
-    <section class="section contact" id="contact">
-      <div class="contact-ghost" aria-hidden="true">HELLO</div>
-      <div class="section-head reveal">
-        <span class="label">(07) Contact</span>
-        <span class="label">Open for select work</span>
-      </div>
-      <h2 class="contact-title reveal">Let's build something <em>worth remembering.</em></h2>
-      <div class="contact-grid">
-        <div class="contact-copy reveal">
-          <p>I'm open to select freelance work, collaborations and interesting problems — especially the ones that sit where software meets security.</p>
-          <div class="contact-email">
-            <a href="mailto:salmansanusi90@gmail.com">salmansanusi90@gmail.com</a>
-            <button class="copy-btn" id="copy-email" type="button">Copy</button>
-          </div>
-          <p class="contact-availability"><span class="status-dot" aria-hidden="true"></span> Available for select projects</p>
-        </div>
-        <div class="contact-links reveal" style="--d:120ms">
-          <a class="contact-link" href="https://github.com/salmansanusisani" target="_blank" rel="noopener">
-            <span>GitHub</span><span>@salmansanusisani <i aria-hidden="true">↗</i></span>
-          </a>
-          <a class="contact-link" href="https://www.upwork.com/freelancers/~018de9421141abd900?mp_source=share" target="_blank" rel="noopener">
-            <span>Upwork</span><span>Hire me <i aria-hidden="true">↗</i></span>
-          </a>
-          <a class="contact-link" href="https://www.instagram.com/svlmvn.exe" target="_blank" rel="noopener">
-            <span>Instagram</span><span>@svlmvn.exe <i aria-hidden="true">↗</i></span>
-          </a>
-          <a class="contact-link" href="https://www.chess.com/member/svlmvn_exe" target="_blank" rel="noopener">
-            <span>Chess.com</span><span>@svlmvn_exe <i aria-hidden="true">↗</i></span>
-          </a>
-        </div>
-      </div>
-      <div class="contact-foot reveal">
-        <span>Abuja, Nigeria — <span id="local-time-2">--:-- WAT</span></span>
-        <span>Usually replies within a day</span>
-      </div>
-    </section>
   </main>
 
   <footer class="site-footer">
     <span class="footer-mark">SSS<span>.</span></span>
     <p class="footer-note">Designed &amp; built by Salman Sanusi Sani. No templates.</p>
     <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="work.html">Work</a>
+      <a href="philosophy.html">Philosophy</a>
+      <a href="contact.html">Contact</a>
       <a href="https://github.com/salmansanusisani" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.upwork.com/freelancers/~018de9421141abd900?mp_source=share" target="_blank" rel="noopener">Upwork</a>
       <a href="mailto:salmansanusi90@gmail.com">Email</a>
-      <a href="#top">Back to top ↑</a>
     </div>
     <span class="footer-copy">© 2026</span>
   </footer>

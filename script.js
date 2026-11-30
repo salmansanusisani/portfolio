@@ -69,24 +69,10 @@
     if (event.key === "Escape") closeMenu();
   });
 
-  const navLinks = $$(".nav a");
-  const navSections = navLinks
-    .map((link) => document.getElementById(link.getAttribute("href").slice(1)))
-    .filter(Boolean);
-  if ("IntersectionObserver" in window && navSections.length) {
-    const navObserver = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (!entry.isIntersecting) return;
-          navLinks.forEach(function (link) {
-            link.classList.toggle("is-active", link.getAttribute("href") === "#" + entry.target.id);
-          });
-        });
-      },
-      { rootMargin: "-45% 0px -50% 0px", threshold: 0 }
-    );
-    navSections.forEach((section) => navObserver.observe(section));
-  }
+  const currentPage = (window.location.pathname.split("/").pop() || "index.html");
+  $$(".nav a").forEach(function (link) {
+    if (link.getAttribute("href") === currentPage) link.classList.add("is-active");
+  });
 
   const revealEls = $$(".reveal");
   if ("IntersectionObserver" in window && !reduceMotion) {
@@ -279,7 +265,6 @@
       return;
     }
 
-    const GLYPH = { p: "♟", n: "♞", b: "♝", r: "♜", q: "♛", k: "♚" };
     const VALUE = { p: 100, n: 320, b: 330, r: 500, q: 900, k: 20000 };
     const MATERIAL = { p: 1, n: 3, b: 3, r: 5, q: 9 };
     const FILES = "abcdefgh";
@@ -387,7 +372,10 @@
           if (piece) {
             const span = document.createElement("span");
             span.className = "piece " + (piece.color === "w" ? "w" : "b");
-            span.textContent = GLYPH[piece.type];
+            const img = document.createElement("img");
+            img.src = "assets/chess/" + piece.color + piece.type + ".png";
+            img.alt = "";
+            span.appendChild(img);
             cell.appendChild(span);
           }
           if (
