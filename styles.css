@@ -626,13 +626,13 @@ body.menu-open .mobile-menu {
   overflow: hidden;
   border-block: 1px solid var(--line);
   background: var(--paper);
-  padding: 16px 0;
+  padding: 18px 0;
 }
 
 .marquee-track {
   display: flex;
   width: max-content;
-  animation: marquee 34s linear infinite;
+  animation: marquee 38s linear infinite;
 }
 
 .marquee:hover .marquee-track {
@@ -642,20 +642,15 @@ body.menu-open .mobile-menu {
 .marquee-group {
   display: flex;
   align-items: center;
+  gap: 20px;
+  padding-right: 20px;
   white-space: nowrap;
 }
 
-.marquee-group span {
-  font-family: "Fraunces", Georgia, serif;
-  font-size: clamp(1.15rem, 2.2vw, 1.9rem);
-  letter-spacing: -0.01em;
-  padding: 0 1.1rem;
-}
-
-.marquee-group i {
-  font-style: normal;
-  color: var(--accent);
-  font-size: 0.9rem;
+.marquee-group img {
+  display: block;
+  height: 32px;
+  width: auto;
 }
 
 .section {
